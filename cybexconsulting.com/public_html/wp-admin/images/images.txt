@@ -1,0 +1,1 @@
+This directory contains images to generate the wp-admin area, including items such as date-button.gif

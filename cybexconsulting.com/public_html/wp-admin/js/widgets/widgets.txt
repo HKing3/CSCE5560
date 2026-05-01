@@ -1,0 +1,1 @@
+widgets hosts javascript widgets that can be used in the website for text, images, etc.

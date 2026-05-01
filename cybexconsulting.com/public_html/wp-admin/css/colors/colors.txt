@@ -1,0 +1,1 @@
+This is a directory containing sub directories of colors, such as blue.

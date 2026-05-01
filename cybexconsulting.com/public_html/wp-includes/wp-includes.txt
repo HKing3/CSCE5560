@@ -1,0 +1,1 @@
+wp-includes hosts much of the content which is displayed for the users. It includes items such as sitemaps, interactivity, fonts, css, images, etc.

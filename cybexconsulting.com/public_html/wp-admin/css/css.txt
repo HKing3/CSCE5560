@@ -1,0 +1,1 @@
+This is a directory containing css for the wp-admin section

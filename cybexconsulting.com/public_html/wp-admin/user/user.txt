@@ -1,0 +1,1 @@
+items such as about.php, admin.php, etc.
